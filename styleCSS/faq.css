@@ -167,6 +167,11 @@ height: 130%;
 object-fit: contain;
 }
 
+.contact-help ol {
+list-style-position: inside;
+padding-left: 0;
+text-align: center;
+}
 .header-icons a {
     color: #111;
     text-decoration: none;

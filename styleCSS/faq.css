@@ -26,6 +26,13 @@ margin: 14px 0 24px;
 text-align: center;
 }
 
+.faq-container ol {
+list-style-position: inside;
+padding-left: 0;
+text-align: center;
+margin: 0 auto;
+}
+
 .search-box {
 height: 38px;
 display: flex;
@@ -167,11 +174,6 @@ height: 130%;
 object-fit: contain;
 }
 
-.contact-help ol {
-list-style-position: inside;
-padding-left: 0;
-text-align: center;
-}
 .header-icons a {
     color: #111;
     text-decoration: none;

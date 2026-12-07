@@ -39,6 +39,11 @@ margin: 10px auto;
 padding-left: 20px;
 }
 
+.faq-container li {
+margin: 5px 0;
+text-align: left;
+}
+
 .search-box {
 height: 38px;
 display: flex;

@@ -246,8 +246,6 @@ button:hover,
 
 .main-nav {
     gap: 60px;
-    align-items: center;
-    display: flex;
-    justify-content: center;
+    left: -200px
 }
 
